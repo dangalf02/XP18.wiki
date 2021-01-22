@@ -28,6 +28,7 @@ investigar funcionamiento, determinar precisión, ver de obtener orientación(si
 ### Detección de obstáculos: 
 Sensor montado sobre Servo para aumentar ángulo.  Desarrollar funciones , probar en simulador Arduino y Robotbasic
 
+## Esquema Eléctrico General
 ![](https://github.com/dangalf02/XP18/blob/main/EsquemaGeneral.jpg)
 
 
